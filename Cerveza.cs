@@ -1,29 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace CrudCerveza
+﻿namespace CrudCerveza
 {
     public class Cervezas
     {
         public string Nombre { get; set; }
-
         public string Estilo { get; set; }
-
         public double Alcohol { get; set; }
-        public Cervezas() {
+
+        public Cervezas()
+        {
             this.Nombre = "";
             this.Estilo = "";
             this.Alcohol = 0;
         }
 
-        public Cervezas(string Nombre, string Estilo, double Alcohol)
+        public Cervezas(string nombre, string estilo, double alcohol)
         {
-            this.Nombre = Nombre; 
-            this.Estilo = Estilo;
-            this.Alcohol = Alcohol;
-        } 
+            this.Nombre = nombre;
+            this.Estilo = estilo;
+            this.Alcohol = alcohol;
+        }
     }
 }
